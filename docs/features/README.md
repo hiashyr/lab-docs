@@ -14,7 +14,7 @@
 - **👶 Детское питание**
 - **🐶 Товары для животных**
 
-![Каталог товаров](https://via.placeholder.com/400x800/FF9800/white?text=Каталог+товаров)
+![Каталог товаров](https://habrastorage.org/r/w1560/getpro/habr/upload_files/d0c/38f/ddb/d0c38fddb337cef7db3282c6743cdb9b.jpg)
 
 ## 🔍 Поиск и фильтрация
 

@@ -22,7 +22,7 @@
 
 ## 🖼️ Обзор приложения
 
-![Главный экран приложения](https://via.placeholder.com/400x800/4CAF50/white?text=Главный+экран+приложения)
+![Главный экран приложения](https://rskrf.ru/upload/medialibrary/578/g9g8igjkpi8ijew6lcyfl7qarqc2ah5q.png)
 
 ## 🔗 Полезные ссылки
 

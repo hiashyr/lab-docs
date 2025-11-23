@@ -12,7 +12,7 @@
 4. **Оплата заказа**
 5. **Отслеживание статуса**
 
-![Процесс заказа](https://via.placeholder.com/400x800/9C27B0/white?text=Оформление+заказа)
+![Процесс заказа](https://lenta.com/globalassets/mp/img/modal-1.png)
 
 ## ⏰ Время доставки
 

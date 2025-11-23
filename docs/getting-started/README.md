@@ -20,7 +20,7 @@
 
 ## 👤 Регистрация и вход
 
-![Экран регистрации](https://via.placeholder.com/400x800/2196F3/white?text=Экран+регистрации)
+![Экран регистрации](https://img.freepik.com/premium-vector/registration-form_23-2147981202.jpg)
 
 Для начала работы необходимо:
 
